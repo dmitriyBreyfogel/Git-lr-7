@@ -49,11 +49,11 @@ public class TaskManager {
                 manager.deleteTask(scanner);
             } else if (matches(command, "clear", "c")) {
                 manager.clearCompleted();
-            } else if (matches(command, "exit", "quit", "e", "q")) {
-                System.out.println("Program finished.");
+            } else if (matches(command, "exit", "quit", "e", "q", "leave")) { // commit 4
+                System.out.println("Task manager is closing."); // commit 4
                 return;
             } else {
-                System.out.println("Unknown command.");
+                System.out.println("Error: unknown command."); // commit 4
             }
         }
     }
