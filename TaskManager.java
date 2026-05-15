@@ -41,7 +41,7 @@ public class TaskManager {
 
             if (matches(command, "list", "l", "checklist")) { // commit 2
                 manager.listTasks();
-            } else if (matches(command, "add", "a")) {
+            } else if (matches(command, "add", "a", "append")) { // commit 3
                 manager.addTask(scanner);
             } else if (matches(command, "done", "d")) {
                 manager.markTaskDone(scanner);
