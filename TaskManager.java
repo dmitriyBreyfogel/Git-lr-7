@@ -23,7 +23,7 @@ public class TaskManager {
         TaskManager manager = new TaskManager();
         Scanner scanner = new Scanner(System.in);
 
-        System.out.println("Simple task tracker");
+        System.out.println("Personal task manager"); // commit 1
         System.out.println("===================");
 
         while (true) {
