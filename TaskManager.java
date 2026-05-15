@@ -65,7 +65,7 @@ public class TaskManager {
         }
 
         System.out.println();
-        System.out.println("Task list:");
+        System.out.println("Current task list:"); // commit 10
         for (Task task : tasks) {
             String status = task.completed ? "[x]" : "[ ]";
             System.out.printf("  %s %d. %s%n", status, task.id, task.title);
