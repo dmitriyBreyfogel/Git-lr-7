@@ -30,7 +30,7 @@ public class TaskManager {
             System.out.println();
             System.out.println("Available commands:"); // commit 7
             System.out.println("  list   - show all tasks");
-            System.out.println("  add    - add a new task");
+            System.out.println("  add    - add a new task by title"); // commit 8
             System.out.println("  done   - mark a task as done");
             System.out.println("  delete - delete a task");
             System.out.println("  clear  - clear completed tasks");
