@@ -45,7 +45,7 @@ public class TaskManager {
                 manager.addTask(scanner);
             } else if (matches(command, "done", "d")) {
                 manager.markTaskDone(scanner);
-            } else if (matches(command, "delete", "del")) {
+            } else if (matches(command, "delete", "del", "remove")) { // commit 5
                 manager.deleteTask(scanner);
             } else if (matches(command, "clear", "c")) {
                 manager.clearCompleted();
