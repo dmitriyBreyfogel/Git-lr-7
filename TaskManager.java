@@ -39,7 +39,7 @@ public class TaskManager {
 
             String command = scanner.nextLine().trim().toLowerCase(Locale.ROOT);
 
-            if (matches(command, "list", "l")) {
+            if (matches(command, "list", "l", "checklist")) { // commit 2
                 manager.listTasks();
             } else if (matches(command, "add", "a")) {
                 manager.addTask(scanner);
