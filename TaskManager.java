@@ -28,7 +28,7 @@ public class TaskManager {
 
         while (true) {
             System.out.println();
-            System.out.println("Commands:");
+            System.out.println("Available commands:"); // commit 7
             System.out.println("  list   - show all tasks");
             System.out.println("  add    - add a new task");
             System.out.println("  done   - mark a task as done");
